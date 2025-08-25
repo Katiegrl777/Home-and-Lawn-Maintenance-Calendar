@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Home Maintenance and Lawn Care Calendar//mxm.dk//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+SUMMARY:Early Fall Fertilizer (25-0-4)
+DESCRIPTION:Apply Sunday Lawn Kickstart or similar (25-0-4). 
+- Best after mowing, on dry grass but moist soil.
+- Avoid heavy rain forecast for 24 hrs after application.
+- Water thoroughly right after applying to help nutrients soak in.
+- Do not apply on very wet grass to prevent runoff.
+DTSTART;TZID=America/New_York:20250904T093226
+DTEND;TZID=America/New_York:20250904T103226
+DTSTAMP:20250825T133226Z
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Early Fall Fertilizer (25-0-4)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Overseeding + Fertilizer (Sun & Shade Mix + Starter Fertilizer 10-10-10)
+DESCRIPTION:Aerate or lightly dethatch first. 
+- Broadcast seed evenly.
+- Follow with starter fertilizer (10-10-10).
+- Best when soil temps 50–65°F, no heavy rain for 24–48 hrs.
+- Keep soil consistently moist for 2–3 weeks.
+DTSTART;TZID=America/New_York:20251004T093226
+DTEND;TZID=America/New_York:20251004T103226
+DTSTAMP:20250825T133226Z
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Overseeding + Fertilizer (Sun & Shade Mix + Starter Fertilizer 10-10-10)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Winter Fertilizer (10-0-20)
+DESCRIPTION:Apply slow-release fertilizer (10-0-20) for root strength. 
+- Best on dry grass, moist soil.
+- Water in well afterward.
+- Apply after final mow before ground freezes.
+DTSTART;TZID=America/New_York:20251108T093226
+DTEND;TZID=America/New_York:20251108T103226
+DTSTAMP:20250825T133226Z
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Winter Fertilizer (10-0-20)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Quarterly HVAC Filter Change
+DESCRIPTION:Replace air filter with correct size. 
+- Turn off system before swapping filter.
+- Check for dust buildup around vent area.
+DTSTART;TZID=America/New_York:20250825T093226
+DTEND;TZID=America/New_York:20250825T103226
+DTSTAMP:20250825T133226Z
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Quarterly HVAC Filter Change
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spring Bulb Planting
+DESCRIPTION:Plant bulbs like tulips, daffodils in layers. 
+- Depth: tulips/daffs 6–8”, crocus 3–4”.
+- Water after planting.
+- Mulch lightly for winter protection.
+DTSTART;TZID=America/New_York:20260313T093226
+DTEND;TZID=America/New_York:20260313T103226
+DTSTAMP:20250825T133226Z
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Spring Bulb Planting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tree & Shrub Fertilizer
+DESCRIPTION:Fertilize trees and shrubs with balanced slow-release fertilizer in early spring or fall. 
+- Avoid fertilizing stressed or drought-damaged plants.
+- Water thoroughly afterward.
+DTSTART;TZID=America/New_York:20260323T093226
+DTEND;TZID=America/New_York:20260323T103226
+DTSTAMP:20250825T133226Z
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tree & Shrub Fertilizer
+END:VALARM
+END:VEVENT
+END:VCALENDAR
