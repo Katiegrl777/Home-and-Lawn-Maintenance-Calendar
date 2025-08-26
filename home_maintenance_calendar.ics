@@ -1,96 +1,63 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Home Maintenance and Lawn Care Calendar//mxm.dk//
+PRODID:-//Home and Garden Maintenance//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
+
 BEGIN:VEVENT
-SUMMARY:Early Fall Fertilizer (25-0-4)
-DESCRIPTION:Apply Sunday Lawn Kickstart or similar (25-0-4). 
-- Best after mowing, on dry grass but moist soil.
-- Avoid heavy rain forecast for 24 hrs after application.
-- Water thoroughly right after applying to help nutrients soak in.
-- Do not apply on very wet grass to prevent runoff.
-DTSTART;TZID=America/New_York:20250904T093226
-DTEND;TZID=America/New_York:20250904T103226
-DTSTAMP:20250825T133226Z
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Early Fall Fertilizer (25-0-4)
-END:VALARM
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=1
+DTSTART;VALUE=DATE:20251101
+SUMMARY:Turn On Humidifier & Replace Filter
+DESCRIPTION:Integrated A/C humidifier. Turn on for heating season. Clean/replace wire mesh filter. Tools: screwdriver, shop vac. Reminder: Turn off in spring.
 END:VEVENT
+
 BEGIN:VEVENT
-SUMMARY:Overseeding + Fertilizer (Sun & Shade Mix + Starter Fertilizer 10-10-10)
-DESCRIPTION:Aerate or lightly dethatch first. 
-- Broadcast seed evenly.
-- Follow with starter fertilizer (10-10-10).
-- Best when soil temps 50–65°F, no heavy rain for 24–48 hrs.
-- Keep soil consistently moist for 2–3 weeks.
-DTSTART;TZID=America/New_York:20251004T093226
-DTEND;TZID=America/New_York:20251004T103226
-DTSTAMP:20250825T133226Z
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Overseeding + Fertilizer (Sun & Shade Mix + Starter Fertilizer 10-10-10)
-END:VALARM
+RRULE:FREQ=YEARLY;BYMONTH=1;BYDAY=2SA
+DTSTART;VALUE=DATE:20250111
+SUMMARY:Install Snow Stakes
+DESCRIPTION:Add driveway and sidewalk snow stakes for plowing visibility. Use reflective fiberglass stakes and rubber mallet. Space 5-6 ft apart.
 END:VEVENT
+
 BEGIN:VEVENT
-SUMMARY:Winter Fertilizer (10-0-20)
-DESCRIPTION:Apply slow-release fertilizer (10-0-20) for root strength. 
-- Best on dry grass, moist soil.
-- Water in well afterward.
-- Apply after final mow before ground freezes.
-DTSTART;TZID=America/New_York:20251108T093226
-DTEND;TZID=America/New_York:20251108T103226
-DTSTAMP:20250825T133226Z
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Winter Fertilizer (10-0-20)
-END:VALARM
+RRULE:FREQ=YEARLY;BYMONTH=8;BYDAY=-1SA
+DTSTART;VALUE=DATE:20250830
+SUMMARY:Fall Lawn Fertilizer (High Nitrogen 32-0-4)
+DESCRIPTION:Apply after mowing. Water in lightly. Keep pets/kids off lawn for 24 hrs. Overseed 1 week later. Best spreader: broadcast.
 END:VEVENT
+
 BEGIN:VEVENT
-SUMMARY:Quarterly HVAC Filter Change
-DESCRIPTION:Replace air filter with correct size. 
-- Turn off system before swapping filter.
-- Check for dust buildup around vent area.
-DTSTART;TZID=America/New_York:20250825T093226
-DTEND;TZID=America/New_York:20250825T103226
-DTSTAMP:20250825T133226Z
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Quarterly HVAC Filter Change
-END:VALARM
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=15
+DTSTART;VALUE=DATE:20250915
+SUMMARY:Overseed & Fertilize (High Phosphorus 10-20-10)
+DESCRIPTION:Best after mowing. Water daily until germination. Avoid heavy traffic. Keep dog/kids off for 14 days. Overseed cool-season grasses. Check soil pH.
 END:VEVENT
+
 BEGIN:VEVENT
-SUMMARY:Spring Bulb Planting
-DESCRIPTION:Plant bulbs like tulips, daffodils in layers. 
-- Depth: tulips/daffs 6–8”, crocus 3–4”.
-- Water after planting.
-- Mulch lightly for winter protection.
-DTSTART;TZID=America/New_York:20260313T093226
-DTEND;TZID=America/New_York:20260313T103226
-DTSTAMP:20250825T133226Z
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Spring Bulb Planting
-END:VALARM
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=10
+DTSTART;VALUE=DATE:20251010
+SUMMARY:Fall Slow-Release Fertilizer (24-0-10)
+DESCRIPTION:Apply to strengthen roots. Best on dry grass, water in. Keep pets/kids off for 24 hrs. Good before winter dormancy.
 END:VEVENT
+
 BEGIN:VEVENT
-SUMMARY:Tree & Shrub Fertilizer
-DESCRIPTION:Fertilize trees and shrubs with balanced slow-release fertilizer in early spring or fall. 
-- Avoid fertilizing stressed or drought-damaged plants.
-- Water thoroughly afterward.
-DTSTART;TZID=America/New_York:20260323T093226
-DTEND;TZID=America/New_York:20260323T103226
-DTSTAMP:20250825T133226Z
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Tree & Shrub Fertilizer
-END:VALARM
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=1
+DTSTART;VALUE=DATE:20250401
+SUMMARY:Start Seeds Indoors (Tomatoes, Strawberries, Cucumbers, Carrots)
+DESCRIPTION:Use seed trays, heat mat, grow light. Thin seedlings. Harden off before transplant. Notes: Carrots prefer direct sow outdoors.
 END:VEVENT
+
+BEGIN:VEVENT
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=25
+DTSTART;VALUE=DATE:20251125
+SUMMARY:Garage Check for Freeze Risk
+DESCRIPTION:Remove/store liquids, paints, fertilizers that can freeze. Protect tools and hoses. Drain sprinkler system.
+END:VEVENT
+
+BEGIN:VEVENT
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=15
+DTSTART;VALUE=DATE:20250515
+SUMMARY:Driveway Sealant
+DESCRIPTION:Clean driveway, fill cracks, apply asphalt sealant. Tools: broom, crack filler, squeegee. Avoid use for 24-48 hrs. Helps winter salt protection.
+END:VEVENT
+
 END:VCALENDAR
